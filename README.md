@@ -5,7 +5,7 @@
 上傳講義（PDF / TXT）→ AI 整理知識點（附來源頁碼與原文）→ AI 出題 → 線上作答與評分 →
 由作答紀錄計算掌握度與弱點 → Leitner 間隔複習 → 下一次出題優先考弱點。
 
-- Demo 影片：[YouTube 連結待補]
+- Demo 影片：<https://youtu.be/whmFDseAFoU>
 
 ## 使用的模型
 
